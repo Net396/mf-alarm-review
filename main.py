@@ -7,7 +7,8 @@ as a personal betrayal.
 """
 import os
 
-# Revised: 'personal betrayal' is the half-awake verdict.
+# Revised twice: 'personal betrayal' is the half-awake
+# verdict after the one-star opener (97 chars).
 TEXT = (
     "One star. It wakes me exactly when I told it to, and "
     "somehow that feels like a personal betrayal."
